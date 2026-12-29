@@ -1,4 +1,8 @@
 
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+do
     local env = type(getgenv) == "function" and getgenv() or _G
     local service = game:GetService("SoundService")
     local old = service:FindFirstChild("MarcLarp_Intro")
@@ -414,7 +418,7 @@ create("Frame", {
 Logos.ledger(Sidebar, 32, UDim2.fromOffset(14, 19))
 create("TextLabel", {
     Size = UDim2.new(1, -59, 0, 38), Position = UDim2.fromOffset(54, 16),
-    BackgroundTransparency = 1, Text = "MARC LARP 2027", TextColor3 = Theme.Text,
+    BackgroundTransparency = 1, Text = "MARC LARP", TextColor3 = Theme.Text,
     Font = FONT_BOLD, TextSize = 12, TextXAlignment = Enum.TextXAlignment.Left,
 }, Sidebar)
 
@@ -3198,7 +3202,7 @@ addSlider("Avatar Opacity", "AvatarOpacity", 0, 90, 100)
 addToggle("Trail", "Trail")
 addToggle("Aura", "Aura")
 
-newTab("LARP CLIENT", 7)
+newTab("MARC LARP", 7)
 addToggle("Korblox Leg", "Korblox")
 addToggle("Fake Headless", "Headless")
 addToggle("Remove Accessories", "NoAccessories")
@@ -4631,3 +4635,5 @@ end
 setMenu(true)
 task.delay(0.4, function() notify("Larp Client loaded") end)
 print("[MARC LARP] loaded | M = menu | X = aimbot | T = select target | V = auto shoot")
+
+
